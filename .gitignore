@@ -4,3 +4,5 @@ dist
 
 .vercel
 *.tsbuildinfo
+v1-full-app/
+v2-story-version/

@@ -40,7 +40,5 @@ Use **Reset demo** (top bar) before every recording. The ☾ button switches dar
 - `src/pages/{student,faculty,admin}`: one folder per role
 - `src/components`: shared UI pieces
 
-Earlier versions are kept in `v1-full-app/` and `v2-story-version/` (not part of the build).
-
 ## Credits
 Background photo: "University College Lawn, University of Toronto, Canada" by Ken Eckert, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons (resized; stored at `public/campus.jpg`). It is used as a generic campus scene; the university in this demo is fictional. The same credit is shown at the bottom of every page.
